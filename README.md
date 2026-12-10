@@ -8,21 +8,23 @@ separate extension install after installation.
 
 The same platforms as [cli-releases](https://github.com/Reflexor-app/cli-releases):
 
-- macOS Apple Silicon — `Reflexor-IDE-darwin-arm64.zip`
-- macOS Intel — `Reflexor-IDE-darwin-x64.zip`
-- Linux x64 — `Reflexor-IDE-linux-x64.tar.gz` and `Reflexor-IDE-linux-x64.deb`
-- Linux ARM64 — `Reflexor-IDE-linux-arm64.tar.gz` and `Reflexor-IDE-linux-arm64.deb`
-- Windows x64 — `Reflexor-IDE-windows-x64.zip` and `Reflexor-IDE-windows-x64-setup.exe`
-- Windows ARM64 — `Reflexor-IDE-windows-arm64.zip` and `Reflexor-IDE-windows-arm64-setup.exe`
+- macOS Apple Silicon — `Reflexor-IDE-darwin-arm64.pkg` and `Reflexor-IDE-darwin-arm64.zip`
+- macOS Intel — `Reflexor-IDE-darwin-x64.pkg` and `Reflexor-IDE-darwin-x64.zip`
+- Linux x64 — `Reflexor-IDE-linux-x64.deb` and `Reflexor-IDE-linux-x64.tar.gz`
+- Linux ARM64 — `Reflexor-IDE-linux-arm64.deb` and `Reflexor-IDE-linux-arm64.tar.gz`
+- Windows x64 — `Reflexor-IDE-windows-x64-setup.exe` and `Reflexor-IDE-windows-x64.zip`
+- Windows ARM64 — `Reflexor-IDE-windows-arm64-setup.exe` and `Reflexor-IDE-windows-arm64.zip`
 
-Every release also includes `SHA256SUMS` and `release-manifest.json`.
+Every release also includes `SHA256SUMS`, `release-manifest.json` and `update-feed.json`.
 
 ## Downloads
 
 Use the latest release for your platform:
 
-- [macOS Apple Silicon](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-darwin-arm64.zip)
-- [macOS Intel](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-darwin-x64.zip)
+- [macOS Apple Silicon .pkg](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-darwin-arm64.pkg)
+- [macOS Apple Silicon zip](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-darwin-arm64.zip)
+- [macOS Intel .pkg](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-darwin-x64.pkg)
+- [macOS Intel zip](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-darwin-x64.zip)
 - [Linux x64 archive](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-linux-x64.tar.gz)
 - [Linux x64 .deb](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-linux-x64.deb)
 - [Linux ARM64 archive](https://github.com/Reflexor-app/ide-releases/releases/latest/download/Reflexor-IDE-linux-arm64.tar.gz)
@@ -36,7 +38,8 @@ Use the latest release for your platform:
 
 ### macOS
 
-1. Open the zip and move `Reflexor IDE.app` to `/Applications`.
+1. Open the `.pkg` to install `Reflexor IDE.app` into `/Applications`, or
+   open the `.zip` and move `Reflexor IDE.app` there yourself.
 2. These builds are **not signed with an Apple Developer ID and are not
    notarized**. Gatekeeper will block a normal double-click.
 3. Right-click the app, choose Open, and confirm the warning. After that
@@ -59,11 +62,28 @@ no Authenticode signature, so SmartScreen may warn on first launch.
 Each build ships the matching published Reflexor extension from Open VSX
 and the matching Reflexor CLI from
 [cli-releases](https://github.com/Reflexor-app/cli-releases), both
-sha256-checked at build time. The first release (v0.1.0) bundles
-extension **0.7.11** and CLI **0.2.9**, on Code-OSS **1.146.0**.
+sha256-checked at build time. The latest release (v0.1.1) bundles
+extension **0.8.1** and CLI **0.3.1**, on Code-OSS **1.146.0**. Earlier
+release: v0.1.0 bundled extension 0.7.11 and CLI 0.2.9.
 
 The CLI is already on the integrated terminal `PATH`. You do not need a
 separate CLI installer inside Reflexor IDE.
+
+## Updates
+
+The IDE checks this repository on launch and every few hours with a
+read-only request for the update feed and `SHA256SUMS`. No user data is
+sent. You can install a verified update from the Help menu.
+
+## Feedback and issues
+
+Found a bug or want to tell us what worked? Open a public issue:
+<https://github.com/Reflexor-app/ide-releases/issues>
+
+Please include your operating system, hardware, the model you used and what
+happened. For the extension, **Reflexor: System Diagnostics** gives a
+redacted report you can paste (remove anything private first). You can also
+email <contato@reflexor.com.br>.
 
 ## Verification
 
