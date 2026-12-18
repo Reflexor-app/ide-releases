@@ -62,8 +62,8 @@ no Authenticode signature, so SmartScreen may warn on first launch.
 Each build ships the matching published Reflexor extension from Open VSX
 and the matching Reflexor CLI from
 [cli-releases](https://github.com/Reflexor-app/cli-releases), both
-sha256-checked at build time. The latest release (v0.1.2) bundles
-extension **0.8.2** and CLI **0.3.2**, on Code-OSS **1.146.0**.
+sha256-checked at build time. The latest release (v0.1.3) bundles
+extension **0.8.3** and CLI **0.3.2**, on Code-OSS **1.150.0**.
 
 The CLI is already on the integrated terminal `PATH`. You do not need a
 separate CLI installer inside Reflexor IDE.
