@@ -4,9 +4,9 @@ This repository publishes the official Reflexor IDE app bundles. The IDE is
 proprietary. It is a Code-OSS white-label build and does not require a
 separate extension install after installation.
 
-## Supported platforms
+## Available platforms
 
-The same platforms as [cli-releases](https://github.com/Reflexor-app/cli-releases):
+All six targets are published. Windows ARM64, Linux ARM64 and macOS Intel are available builds; tested support is not promised for every target:
 
 - macOS Apple Silicon — `Reflexor-IDE-darwin-arm64.pkg` and `Reflexor-IDE-darwin-arm64.zip`
 - macOS Intel — `Reflexor-IDE-darwin-x64.pkg` and `Reflexor-IDE-darwin-x64.zip`
@@ -62,9 +62,8 @@ no Authenticode signature, so SmartScreen may warn on first launch.
 Each build ships the matching published Reflexor extension from Open VSX
 and the matching Reflexor CLI from
 [cli-releases](https://github.com/Reflexor-app/cli-releases), both
-sha256-checked at build time. The latest release (v0.1.1) bundles
-extension **0.8.1** and CLI **0.3.1**, on Code-OSS **1.146.0**. Earlier
-release: v0.1.0 bundled extension 0.7.11 and CLI 0.2.9.
+sha256-checked at build time. The latest release (v0.1.2) bundles
+extension **0.8.2** and CLI **0.3.2**, on Code-OSS **1.146.0**.
 
 The CLI is already on the integrated terminal `PATH`. You do not need a
 separate CLI installer inside Reflexor IDE.
