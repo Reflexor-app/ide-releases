@@ -62,8 +62,8 @@ no Authenticode signature, so SmartScreen may warn on first launch.
 Each build ships the matching published Reflexor extension from Open VSX
 and the matching Reflexor CLI from
 [cli-releases](https://github.com/Reflexor-app/cli-releases), both
-sha256-checked at build time. The latest release (v0.1.4) bundles
-extension **0.8.4** and CLI **0.3.3**, on Code-OSS **1.150.0**.
+sha256-checked at build time. The latest release (v0.1.5) bundles
+extension **0.8.8** and CLI **0.3.4**, on Code-OSS **1.150.0**.
 
 Inference runs on the embedded Reflexor runtime by default. Ollama remains
 an explicit option and fallback. The model is a separate download, offered
